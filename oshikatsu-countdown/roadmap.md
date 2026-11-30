@@ -13,6 +13,7 @@
 | [シェア](features/13-share.md) | 実装済み。1.3.0 で出す | 時期は未定 |
 | [推し活のモチーフ](features/18-oshikatsu-motifs.md)（ホームと推しの一覧） | 実装済み。1.4.0 で出す | 時期は未定 |
 | [残り時間のタイル](features/19-countdown-tiles.md)（予定の詳細の残りの見せ方） | 実装済み。1.4.0 で出す | 時期は未定 |
+| [推しの人数の上限](features/06-oshi.md#登録できる人数)（無料は 5 人まで。6 人目からは [Plus](features/14-plus.md)） | 実装済み。1.4.0 で出す | Plus と一緒に入れる |
 
 ## Android 版で追いつくもの
 
