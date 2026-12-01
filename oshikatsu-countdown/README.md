@@ -32,6 +32,7 @@
 | [推し活のモチーフ](features/18-oshikatsu-motifs.md) | あり | 予定 |
 | [残り時間のタイル](features/19-countdown-tiles.md) | あり | 予定 |
 | [推しのラベル](features/20-oshi-labels.md) | あり | 予定 |
+| [ステッカー](features/21-stickers.md) | あり | 予定 |
 <!-- features:end -->
 
 ## 読む順番
